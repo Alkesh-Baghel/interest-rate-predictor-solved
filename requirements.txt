@@ -1,0 +1,16 @@
+Flask
+python-dotenv
+fredapi
+pandas
+requests
+xgboost
+shap
+scikit-learn
+statsmodels
+certifi
+numpy
+gunicorn
+tensorflow
+prophet
+flask_cors
+plotly
